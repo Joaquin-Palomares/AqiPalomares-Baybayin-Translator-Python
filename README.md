@@ -4,8 +4,9 @@ English 2 Q2 MS2+ | B17+ General Baybayin Translator: Python Edition
 By Joaquin Palomares, uploaded Dec 31, 2026
 
 Attached in this repository is a general and basic B17+ Baybayin Translator, which translates Filipino text to Baybayin.
+You will need the Noto Sans Tagalog font installed to view this code and its output.
 This translator is limited to the spelling of Filipin words, not the phonemes themselves. Expect some errors in high vocabulary Filipino.
-There are 3 main rules and preconditions to follow in order for t
+There are 3 main rules and preconditions to follow in order for an error not to appear.
 
 Rules and Preconditions in using this Baybayin Translator:
 
