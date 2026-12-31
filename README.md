@@ -15,5 +15,6 @@ Rules and Preconditions in using this Baybayin Translator:
 
 Provided are sample sentences which follow the above rules:
 
+"magsasaka."
 "Kapag may tiyaga, may nilaga."
 "Pupunta ba tayo sa [mall] mamaya?"
